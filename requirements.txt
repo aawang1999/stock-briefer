@@ -5,3 +5,7 @@ yfinance
 plotly
 ecocal
 python-telegram-bot
+# ecocal 1.2.1 pins pandas==2.1.4, which requires NumPy 1.x.
+# PyArrow 26 raises ImportError on NumPy <2 and breaks st.dataframe.
+# 25.0.0 also segfaults under Streamlit, so stay on 24.x.
+pyarrow>=24.0.0,<25
